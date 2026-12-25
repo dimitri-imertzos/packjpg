@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026/09/07 17:43:09.133,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.AriCoder.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.161,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.BitOps.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.191,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.DCT.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.219,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.Huffman.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.244,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.JpegCodec.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.270,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.JpegHeader.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.298,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.JpegIO.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.332,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.JpegLS.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.358,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.386,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.PjgDecode.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.411,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.PjgEncode.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.439,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.Predict.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.466,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.State.pas</Transaction>
+    <Transaction>2026/09/07 17:43:09.492,=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\PackJPG.Tables.pas</Transaction>
+    <Transaction>2026/09/07 17:51:03.977,C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\Project1.dproj=C:\Users\Administrator\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>2026/09/07 17:51:20.329,C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\packjpg_dll.dproj=C:\Users\Administrator\Documents\My_Projects\Archiver\Contrib\packjpg\Project1.dproj</Transaction>
+  </Transactions>
+</BorlandProject>
